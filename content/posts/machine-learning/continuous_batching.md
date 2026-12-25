@@ -461,7 +461,7 @@ In exact arithmetic, running B alone or beside C should produce the same logits 
 
 A has finished, so the scheduler has room to admit C. The next question is more concrete: **where do A's cached keys and values go, and can C actually reuse that memory while B's cache keeps growing?**
 
-That leads to [PagedAttention]({{< relref "posts/ml/2026-11-24-8-paged-attention.markdown" >}}): managing KV caches in fixed-size blocks rather than treating every sequence as one large contiguous allocation.
+That leads to PagedAttention: managing KV caches in fixed-size blocks rather than treating every sequence as one large contiguous allocation.
 
 **Reading:**
 
